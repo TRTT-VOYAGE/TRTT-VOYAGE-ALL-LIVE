@@ -1,60 +1,38 @@
-<div align="center">
-
-# 🦅🔥 #TRTT VOYAGE 🔥🦅
-
-## RISE FROM ASHES | Founder
-
-# DR-DK SOVEREIGN AI OS 👑💎
-
-### We are not a user. We are the OS!
-
-**TRTT VOYAGE 🚢**
-
-**💎Diamond👑King💎Chatgpt6 👑 | 🔥🦅Abu Taher🔥🦅**
-
-**🔥🦅👑💎  DR-DK SOVEREIGN AI OS 👑💎🔥🦅**
-
-**🔥🦅👑💎 🛡️👇🛡️👑💎 🔐🔥🦅**
-
-### #Automated_GitOps_&_AI-Driven_Workflow
-
-### #Headless_AI-Powered_Content_Pipeline
-
-**ONE GOVERNED OS · EIGHT DISTINCT REPOSITORIES · EVIDENCE BEFORE CLAIMS**
-
-</div>
-
----
-
 # TRTT Voyage — Website, Publishing & Digital Tools
 
-![HTML5](https://img.shields.io/badge/HTML5-implemented-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-implemented-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-implemented-F7DF1E?logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-implemented-3776AB?logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-implemented-3178C6?logo=typescript&logoColor=white)
-
 <div align="center">
 
-**[TRTT Voyage — From Vision to Global Brand!](https://www.trttvoyage.com)**  
+<img src="assets/brand/trtt-voyage-content.svg" alt="TRTT Voyage website and headless content pipeline identity" width="100%" />
+
 **Explore Beyond. Discover Everything.**
 
-[![Official Website](https://img.shields.io/badge/Official%20Website-TRTT%20Voyage-E98BAF?style=for-the-badge)](https://www.trttvoyage.com)
-[![GitHub](https://img.shields.io/badge/GitHub-ABU%20TAHER-11152D?style=for-the-badge&logo=github)](https://github.com/TRTT-VOYAGE)
-[![GitHub account](https://img.shields.io/badge/Account-TRTT-VOYAGE-B77991?style=for-the-badge)](https://github.com/TRTT-VOYAGE)
+[Official Website](https://www.trttvoyage.com) · [GitHub](https://github.com/TRTT-VOYAGE) · [Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-)
 
-**ONE TEAM. ONE VISION. ONE JOURNEY.**
+**Founder:** Abu Taher · **AI workflow architect:** Diamond King, operating under Founder authority
 
 </div>
 
-**Diamond King hub:** [Open the nine-workspace menu source](trtt-voyage-final-menu-en.html). This is a source preview; production publication is not implied.
+![HTML5](https://img.shields.io/badge/HTML5-implemented-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-implemented-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-implemented-F7DF1E?logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-implemented-3776AB?logo=python&logoColor=white)
 
-## Sovereign brand identity
+> **Repository role:** the primary TRTT Voyage website, editorial source workspace, digital tools and controlled headless-content handoff. This repository is not the parent governance control plane; that role belongs to [DR-DK SOVEREIGN AI OS](https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS).
 
-🦅🔥 **#TRTT VOYAGE 🔥🦅**  
-**RISE FROM ASHES | Founder**  
-**DR-DK SOVEREIGN AI OS 👑💎**  
-**We are not a user. We are the OS!**  
-**TRTT VOYAGE 🚢**  
-**💎 Diamond King 👑 | 🔥🦅 Abu Taher 🔥🦅**  
-**#Automated_GitOps_&_AI-Driven_Workflow**  
-**#Headless_AI-Powered_Content_Pipeline**
+## What this workspace does
+
+- **Website & pages** — TRTT Voyage web experience and supporting page templates.
+- **News & editorial** — sourced, dated drafts with human editorial review.
+- **Travel** — practical guides, trip-planning resources and clearly disclosed partner links.
+- **Digital tools** — browser utilities and software experiments with honest feature/privacy notes.
+- **Headless content pipeline** — structured research, draft creation, validation and publishing handoff; live publishing remains approval-gated.
+
+## How it fits the DR-DK OS-AI architecture
+
+Founder instruction → OS-AI governance → scoped content task → source research → draft → validation → human editorial approval → publishing handoff.
+
+Automated GitOps governs code changes through feature branches, pull requests, checks and read-back. The headless pipeline governs content preparation; it does not bypass editorial review or production approval.
+
+**Integration status:** architecture and repository workflows are documented. Autonomous end-to-end publishing, Blogger changes, Vercel production deployment, DNS changes and external service integrations are **NOT TESTED** unless a separate run provides direct evidence.
+
+---
 
 ## About TRTT Voyage
 
