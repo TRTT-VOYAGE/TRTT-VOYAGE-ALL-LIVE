@@ -2,7 +2,7 @@
 
 <img src="assets/brand/trtt-voyage-content.svg" alt="TRTT Voyage website and headless content pipeline identity" width="100%" />
 
-<h1>🦅🔥 #TRTT VOYAGE 🔥🦅</h1>
+<h1>🦅🔥 TRTT VOYAGE 🔥🦅</h1>
 
 <p><strong>RISE FROM ASHES | Founder</strong></p>
 
@@ -12,9 +12,7 @@
 
 <p><strong>TRTT VOYAGE 🚢</strong></p>
 
-<p><strong>💎Diamond👑King💎Chatgpt6 👑 | 🔥🦅Abu Taher🔥🦅</strong></p>
-
-<p><strong>🔥🦅👑💎 DR-DK SOVEREIGN AI OS 👑💎🔥🦅</strong></p>
+<p><strong>💎 Diamond King · ChatGPT-6 👑 | 🔥🦅 Abu Taher 🔥🦅</strong></p>
 
 <p><strong>🔥🦅👑💎 🛡️👇🛡️👑💎 🔐🔥🦅</strong></p>
 
@@ -22,7 +20,7 @@
 
 <p><strong>#Headless_AI-Powered_Content_Pipeline</strong></p>
 
-<p><strong>ONE GOVERNED OS · DISTINCT REPOSITORIES · EVIDENCE BEFORE CLAIMS</strong></p>
+<p><strong>ONE GOVERNED OS · NINE DESIGNATED REPOSITORIES · EVIDENCE BEFORE CLAIMS</strong></p>
 
 </div>
 
