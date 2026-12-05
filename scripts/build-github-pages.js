@@ -14,7 +14,7 @@ const ROOT_FILES = [
   'index.html', 'about.html', 'app.html', 'contact.html', 'disclaimer.html',
   'privacy.html', 'terms.html', 'travel-guide.html', 'latest_travel_news.html',
   'flightscoutpro-itinerary.html', 'super-app.html', 'manifest.json', 'sw.js',
-  'trtt-hub.css', 'trtt-voyage-menu.js', 'trtt-voyage-logo.svg', 'hero-flight.svg', 'affiliate-links.js', 'affiliate-services.json'
+  'trtt-hub.css', 'trtt-voyage-menu.js', 'trtt-voyage-logo.svg', 'hero-flight.svg', 'trtt-owned-navigation.js', 'affiliate-links.js', 'affiliate-services.json'
 ];
 const DIRECTORY_RULES = [
   ['assets/css', /^trtt-voyage-site\.css$/i],

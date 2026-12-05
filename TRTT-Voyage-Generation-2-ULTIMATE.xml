@@ -93,7 +93,7 @@ img{max-width:100%;height:auto}
             <b:widget-setting name='text-0'>Home</b:widget-setting><b:widget-setting name='link-0'>/</b:widget-setting>
             <b:widget-setting name='text-1'>Explore</b:widget-setting><b:widget-setting name='link-1'>/search/label/Travel</b:widget-setting>
             <b:widget-setting name='text-2'>News</b:widget-setting><b:widget-setting name='link-2'>/search/label/News</b:widget-setting>
-            <b:widget-setting name='text-3'>Tools</b:widget-setting><b:widget-setting name='link-3'>https://cocvghuj-trtt-news-bot.vercel.app/super-app</b:widget-setting>
+            <b:widget-setting name='text-3'>Tools</b:widget-setting><b:widget-setting name='link-3'>/super-app.html</b:widget-setting>
             <b:widget-setting name='text-4'>About</b:widget-setting><b:widget-setting name='link-4'>/p/about-us.html</b:widget-setting>
           </b:widget-settings>
           <b:includable id='main'><ul><b:loop values='data:links' var='link'><li><a expr:href='data:link.target'><data:link.name/></a></li></b:loop></ul></b:includable>
