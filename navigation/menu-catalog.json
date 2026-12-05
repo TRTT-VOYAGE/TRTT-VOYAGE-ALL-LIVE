@@ -10,7 +10,7 @@
     {"id":"news","label":"News & Media","items":[{"label":"TRTT Voyage publishing source","url":"https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-ALL-LIVE","description":"Website and content source"}]},
     {"id":"os","label":"DR-DK OS & Projects","items":[
       {"label":"DR-DK SOVEREIGN AI OS","url":"https://github.com/TRTT-VOYAGE/DR-DK-SOVEREIGN-AI-OS","description":"Governance and orchestration"},
-      {"label":"Diamond King Command Center","url":"https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--COMMAND-CENTER-CHAT-GPT6-","description":"Owner control desk"},
+      {"label":"Diamond King Command Center","url":"https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-","description":"Owner control desk"},
       {"label":"Learning Journey","url":"https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-LERLING-JOURNEY-FROM-DIAMOND-KING-","description":"Learning and evidence journal"},
       {"label":"Founder profile","url":"https://github.com/TRTT-VOYAGE/ABU-TAHER","description":"Public portfolio and profile"}]},
     {"id":"community","label":"Community","items":[
