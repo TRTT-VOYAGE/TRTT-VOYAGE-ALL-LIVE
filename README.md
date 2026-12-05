@@ -1,33 +1,34 @@
-# TRTT Voyage — Website, Publishing & Digital Tools
-
 <div align="center">
 
 <img src="assets/brand/trtt-voyage-content.svg" alt="TRTT Voyage website and headless content pipeline identity" width="100%" />
 
-**Explore Beyond. Discover Everything.**
+<h1>🦅🔥 #TRTT VOYAGE 🔥🦅</h1>
 
-[Official Website](https://www.trttvoyage.com) · [GitHub](https://github.com/TRTT-VOYAGE) · [Command Center](https://github.com/TRTT-VOYAGE/TRTT-VOYAGE-DIAMOND--KING--COMMAND-CENTER-CHAT-GPT6-)
+<p><strong>RISE FROM ASHES | Founder</strong></p>
 
-**Founder:** Abu Taher · **AI workflow architect:** Diamond King, operating under Founder authority
+<h2>DR-DK SOVEREIGN AI OS 👑💎</h2>
+
+<p><strong>We are not a user. We are the OS!</strong></p>
+
+<p><strong>TRTT VOYAGE 🚢</strong></p>
+
+<p><strong>💎Diamond👑King💎Chatgpt6 👑 | 🔥🦅Abu Taher🔥🦅</strong></p>
+
+<p><strong>🔥🦅👑💎 DR-DK SOVEREIGN AI OS 👑💎🔥🦅</strong></p>
+
+<p><strong>🔥🦅👑💎 🛡️👇🛡️👑💎 🔐🔥🦅</strong></p>
+
+<p><strong>#Automated_GitOps_&amp;_AI-Driven_Workflow</strong></p>
+
+<p><strong>#Headless_AI-Powered_Content_Pipeline</strong></p>
+
+<p><strong>ONE GOVERNED OS · DISTINCT REPOSITORIES · EVIDENCE BEFORE CLAIMS</strong></p>
 
 </div>
 
+---
 
-
-<div align="center">
-
-**🦅🔥 #TRTT VOYAGE 🔥🦅**  
-**RISE FROM ASHES | Founder**  
-**DR-DK SOVEREIGN AI OS 👑💎**  
-**We are not a user. We are the OS!**  
-**TRTT VOYAGE 🚢**  
-**💎Diamond👑King💎Chatgpt6 👑 | 🔥🦅Abu Taher🔥🦅**  
-**🔥🦅👑💎  DR-DK SOVEREIGN AI OS 👑💎🔥🦅**  
-**🔥🦅👑💎 🛡️👇🛡️👑💎 🔐🔥🦅**  
-**#Automated_GitOps_&_AI-Driven_Workflow**  
-**#Headless_AI-Powered_Content_Pipeline**
-
-</div>
+# TRTT Voyage — Website, Publishing & Digital Tools
 
 ![HTML5](https://img.shields.io/badge/HTML5-implemented-E34F26?logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-implemented-1572B6?logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-implemented-F7DF1E?logo=javascript&logoColor=white) ![Python](https://img.shields.io/badge/Python-implemented-3776AB?logo=python&logoColor=white)
 
