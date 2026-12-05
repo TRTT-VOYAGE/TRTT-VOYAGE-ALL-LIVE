@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Google Research explores reasoning AI training without annotated explanations | TRTT Voyage</title>
+<meta name="description" content="Google Research's commitment-tuning study explores training reasoning models from question-and-answer pairs without human-written reasoning traces, while examining the trade-off between learning speed and noisy data.">
+<meta name="author" content="TRTT Voyage Editorial"><meta name="date" content="2026-12-05"><meta name="robots" content="noindex,nofollow">
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.7;max-width:820px;margin:2rem auto;padding:0 1rem;color:#20242d}
+h1{line-height:1.2;font-size:2.1rem}h2{margin-top:2rem}.meta,.caption,.note{color:#5d6470;font-size:.94rem}
+figure{margin:1.5rem 0}figure img{display:block;width:100%;height:auto;border-radius:10px}a{overflow-wrap:anywhere}
+.takeaway{border-left:4px solid #D6A542;padding:.8rem 1rem;background:#faf7ef}
+</style></head>
+<body><article>
+<header><p class="meta">TRTT VOYAGE · AI & SOFTWARE · 5 DECEMBER 2026</p>
+<h1>Google Research explores a new way to train reasoning AI without human-written explanations</h1>
+<p><strong>A new “commitment tuning” approach aims to help reasoning models learn from question-and-answer examples alone. The study also highlights a difficult engineering trade-off: pushing models harder can help them learn, but may make them more likely to absorb incorrect training labels.</strong></p></header>
+<figure><img src="https://storage.googleapis.com/gweb-research2023-media/original_images/CommitmentTuning1_Continuum.png" alt="Google Research diagram showing a commitment parameter between reinforcement learning and supervised fine-tuning">
+<figcaption class="caption">Google Research's diagram of the commitment spectrum between reinforcement learning and supervised fine-tuning. Image source: Google Research, 4 December 2026.</figcaption></figure>
+<h2>What happened?</h2>
+<p>Google Research published a study on 4 December 2026 introducing <em>commitment tuning</em>, a post-training method for reasoning models. The goal is to reduce the need for human-annotated reasoning traces—examples that show not only the correct answer, but also the steps used to reach it.</p>
+<p>Many reasoning-model pipelines use supervised fine-tuning (SFT) on annotated explanations before reinforcement learning with verifiable rewards. Google’s researchers describe a family of training losses that connects these approaches through a parameter called <em>commitment</em>. Their proposed Gradient-Amplified RL (GARL) method uses input-output pairs and adjusts how strongly training emphasizes examples the model currently finds difficult.</p>
+<h2>Why does it matter?</h2>
+<p>High-quality reasoning traces can be expensive or difficult to collect. That becomes more challenging beyond ordinary text—for example, when a robot must learn movements, an agent must learn interface actions, or a scientific system must reason about complex processes.</p>
+<p>If a model can learn useful reasoning behaviour from verified inputs and outputs, developers may have more options for building training datasets. It could reduce dependence on manually written explanations in domains where those explanations are hard to produce.</p>
+<h2>The caveat: faster learning is not automatically safer learning</h2>
+<p>The paper does not claim that every training problem is solved. Its central trade-off is that stronger commitment can help a model escape a “cold start”—the stage where it almost never produces a correct answer—but can also make it more likely to fit noisy or incorrect labels. Lower commitment can be more resistant to noisy supervision, yet may struggle to get a model learning in the first place.</p>
+<p>In one reported FinQA experiment, the researchers deliberately corrupted 20% of training answers. At commitment q = 1, they reported relative performance drops of 12–29% across the listed metrics. At q = 0.75, the reported drop was at most 3%. These results apply to the tested models and benchmark; they are not a guarantee for other datasets or production systems.</p>
+<p>The experiments described in the post cover text question-answering on Qwen 3 (0.6B and 8B) and Gemma 4 E4B. Google presents broader applications as a research direction, not as proven deployment results.</p>
+<h2>What developers should take from this</h2>
+<ul><li><strong>Measure data quality, not just model accuracy.</strong> A method that learns quickly can still amplify mistakes in its labels.</li>
+<li><strong>Keep evaluation data separate.</strong> Test on held-out examples and report the benchmark, model size and evaluation method.</li>
+<li><strong>Compare training strategies.</strong> The best commitment setting may depend on how difficult and noisy the dataset is.</li>
+<li><strong>Do not confuse research with a production feature.</strong> Reproduce the method on your own workload before making product or cost claims.</li></ul>
+<div class="takeaway"><strong>TRTT Voyage analysis:</strong> The practical value is not simply “AI can reason without explanations.” It is a more precise engineering question: how can a model learn from sparse feedback without becoming overconfident in bad labels? For teams building AI products, data validation and independent testing remain as important as model architecture.</div>
+<h2>Source and further reading</h2>
+<p>Primary source: <a href="https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/">Google Research — “Commitment tuning: Training reasoning models without annotated rationales” (4 December 2026)</a>.</p>
+<p>Research paper: <a href="https://arxiv.org/">Open the paper linked from the Google Research announcement</a>.</p>
+<footer><p class="note"><strong>Editorial status:</strong> Unpublished draft for review. Facts and numerical results are summarized from the primary source. No claim is made that this method is available as a commercial Google product.</p><p class="note">© TRTT Voyage · Explore Beyond. Discover Everything.</p></footer>
+</article></body></html>
