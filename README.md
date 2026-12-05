@@ -62,7 +62,7 @@ Not every idea or prototype is a finished or publicly deployed product. Each fea
 ## Application and repository links
 
 - **GitHub source:** this repository.
-- **Vercel project domain:** [cocvghuj-trtt-news-bot.vercel.app](https://cocvghuj-trtt-news-bot.vercel.app/) — a READY production deployment exists in the connected Vercel project, but the project live-alias flag and public access have not been independently confirmed.
+- **Vercel deployment:** deployment status and public alias are not certified by this repository README; verify the live project and domain independently before describing a production deployment.
 - **FlightScoutPro:** a separate project with separate ownership and workflows. It is not part of TRTT Voyage publishing or credential scope.
 
 The canonical TRTT Voyage website link is shown first. The older GitHub repository name, Blogger source folder identifiers, and Vercel project slug are technical identifiers; they are not the public brand name.
