@@ -45,7 +45,7 @@ function makeContext(config, fetchFails) {
 
   const document = {
     readyState: "complete",
-    currentScript: { src: "https://cocvghuj-trtt-news-bot.vercel.app/trtt-blog-menu.js" },
+    currentScript: { src: "https://www.trttvoyage.com/trtt-blog-menu.js" },
     querySelectorAll(selector) {
       assert.equal(selector, "#main-menu-nav");
       return navs;
@@ -57,7 +57,7 @@ function makeContext(config, fetchFails) {
 
   const window = { location: { origin: "https://www.trttvoyage.com" } };
   const fetch = async (url, options) => {
-    assert.equal(url, "https://cocvghuj-trtt-news-bot.vercel.app/blog-control.json");
+    assert.equal(url, "https://www.trttvoyage.com/blog-control.json");
     assert.equal(options.credentials, "omit");
     assert.equal(options.mode, "cors");
     if (fetchFails) throw new Error("simulated network failure");
