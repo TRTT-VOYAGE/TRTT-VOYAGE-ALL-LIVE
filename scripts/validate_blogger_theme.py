@@ -76,7 +76,7 @@ expected = {
     "text-0": "Home", "link-0": "/",
     "text-1": "Explore", "link-1": "/search/label/Travel",
     "text-2": "News", "link-2": "/search/label/News",
-    "text-3": "Tools", "link-3": "https://cocvghuj-trtt-news-bot.vercel.app/super-app",
+    "text-3": "Tools", "link-3": "/super-app.html",
     "text-4": "About", "link-4": "/p/about-us.html",
 }
 for key, value in expected.items():
