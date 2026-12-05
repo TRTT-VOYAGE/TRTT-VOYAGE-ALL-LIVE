@@ -1,48 +1,18 @@
-# Security Policy — TRTT European Family Travel — Marker 787950
+# Security Policy — TRTT Voyage
 
-## TRTT Super App Security
+## Scope
+This policy covers this repository's source and documented workflows. It does not certify the security of Blogger, Telegram, hosting providers, affiliate networks, analytics platforms, connected accounts or deployed copies.
 
-This project powers European Family Travel automation for:
-- GitHub Pages Fast Load: https://cocvghuj.github.io/Cocvghuj-trtt-news-bot/
-- Blogger Auto Post + Telegram Channel
-- Affiliate Network: Aviasales Marker 787950 + Amazon amzn.to/4shg6Hn
+## Reporting
+Do not publish exploit details, credentials, personal data or sensitive logs in public issues or pull requests. Use GitHub private vulnerability reporting if enabled; otherwise contact the Owner through an established private channel and confirm a secure reporting route before sending technical details. No response-time guarantee is made.
 
-We take security seriously — Affiliate links and customer emails are protected via GitHub Secrets.
+Include the affected path and commit, impact, safe reproduction steps using test data, and a suggested mitigation when available.
 
-## Supported Versions
+## Credential handling
+Never commit passwords, refresh tokens, API keys, bot tokens or private account identifiers. Public affiliate tracking markers and public partner URLs are not secrets. If a credential is exposed, revoke or rotate it at the issuing service immediately; deleting it from the latest commit does not invalidate it or remove historical copies.
 
-We actively support security updates for the main travel bot pipeline.
+## Publishing and third-party systems
+Do not test or modify production websites, Blogger, Telegram, affiliate dashboards or hosting accounts without explicit authorization. A successful GitHub check is not production security evidence.
 
-| Version | Supported | Notes |
-|---------|-----------|-------|
-| 5.1.x   | ✅ | Current Main Branch — Marker 787950 Active |
-| 5.0.x   | ✅ | Stable Travel Bot |
-| 4.0.x   | ✅ | Legacy with Fast GitHub Mirror |
-| < 4.0   | ❌ | No longer supported |
-
-## Reporting a Vulnerability
-
-If you discover a security vulnerability, especially related to:
-
-- `config.py` secrets (BLOGGER_BLOG_ID, TELEGRAM_BOT_TOKEN, TRAVEL_PAYOUT_MARKER)
-- Affiliate link injection (Aviasales, Kiwitaxi, Airalo, Amazon)
-- GitHub Pages exposure
-
-**Please do NOT open a public issue.**
-
-Instead:
-
-1. Email: Contact via GitHub Profile — Cocvghuj
-2. Go to: Security Tab → Report a vulnerability (Private)
-3. Expected response: Within 48 hours
-4. If accepted: Fix will be deployed via `latest_travel_news.html` pipeline + new release
-5. If declined: We will explain why
-
-## Token Safety
-
-- All API keys stored in GitHub Secrets — never hardcoded
-- MARKER 787950 is public tracking, not a secret — safe to expose
-- Amazon Link amzn.to/4shg6Hn is public — safe
-- GMAIL_APP_PASSWORD and BLOGGER_REFRESH_TOKEN must remain secret
-
-Thank you for keeping TRTT Safe!
+## Verification boundary
+This policy does not prove that secret scanning, push protection, Dependabot alerts, branch protection, 2FA, collaborator review, historical secret scans or deployment controls are enabled. Verify each separately.
