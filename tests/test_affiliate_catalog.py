@@ -44,10 +44,15 @@ class AffiliateCatalogTests(unittest.TestCase):
             service for service in self.services
             if service["network"] == "amazon-associates"
         ]
+        direct = [
+            service for service in self.services
+            if service["network"] == "direct"
+        ]
         self.assertEqual(len(travelpayouts), 20)
+        self.assertEqual(len(direct), 4)
         self.assertEqual(len(amazon), 1)
-        self.assertEqual(len(self.services), len(travelpayouts) + len(amazon))
-        self.assertEqual(len(self.services), 21)
+        self.assertEqual(len(self.services), len(travelpayouts) + len(direct) + len(amazon))
+        self.assertEqual(len(self.services), 25)
 
     def test_catalog_ids_and_urls_are_unique(self):
         ids = [service["id"] for service in self.services]
