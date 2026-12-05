@@ -96,5 +96,16 @@ class BloggerHtmlDraftValidationTests(unittest.TestCase):
                 os.chdir(previous)
 
 
+    def test_google_commitment_tuning_news_draft_is_blogger_ready(self):
+        target = Path("blog/drafts/2026-12-05-google-commitment-tuning.html")
+        title, article = validate_article(str(target))
+        self.assertEqual(
+            title,
+            "Google Research explores a new way to train reasoning AI without human-written explanations",
+        )
+        self.assertIn("Commitment tuning", article)
+        self.assertIn("CommitmentTuning1_Continuum.png", article)
+
+
 if __name__ == "__main__":
     unittest.main()
