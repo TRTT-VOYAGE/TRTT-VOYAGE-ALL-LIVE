@@ -201,3 +201,14 @@ This repository's public HTML build injects the shared TRTT owned-network naviga
 - [Vercel project URL](https://cocvghuj-trtt-news-bot.vercel.app/) — public availability not independently verified.
 
 Cloudflare public destination URL is not listed yet. Blogger snippet: [draft only](docs/navigation/BLOGGER-OWNED-NAVIGATION-SNIPPET.md).
+
+
+## Security, licensing and publishing boundaries
+
+- This repository is the TRTT Voyage website, editorial and publishing source. A source file or preview link is not proof of a live production deployment.
+- Treat Blogger, Telegram, affiliate, analytics and hosting credentials as secrets. Public affiliate tracking identifiers and public partner URLs are not credentials; never expose passwords, refresh tokens, API keys or private account data.
+- Use scoped feature branches and pull requests. Back up and test publishing/theme changes before any production publication; production publishing and deployment require their own approval.
+- Date and source-check factual/news content, disclose affiliate relationships clearly, and preserve the provenance and license of images, fonts, code and other assets.
+- The root MIT license applies only to eligible first-party software authored by Abu Taher or contributors who granted those rights. It does not license TRTT trademarks, brand identity, editorial works, third-party media or imported components unless their owners grant those rights.
+- See [Security Baseline](docs/SECURITY-BASELINE.md), [License & Provenance](docs/LICENSE-AND-PROVENANCE.md) and [Third-Party Notices](THIRD-PARTY-NOTICES.md).
+- GitHub settings, secret scanning, historical secret review, production security and connected-service runtime are NOT VERIFIED unless separately tested.
